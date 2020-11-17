@@ -1,3 +1,3 @@
 Descripción:
 
-![673](https://ibb.co/NF7tQbL)
+![](https://ibb.co/NF7tQbL)
