@@ -1,4 +1,4 @@
-**Conclusión:**
+## **Conclusión:**
 
 
 El proyecto que realice fue de lo más interesante, ya que nunca había usado las librerías de Jflex y Jcup y al momento de usarlas se me hizo algo confuso ya que no entendía bien lo que hacía cada una de ellas pero gracias a la explicación y guías del profesor de la materia y los códigos proporcionados, pude entender poco a poco con la práctica que acciones se realizaban durante la ejecución. Un compilador parece algo sencillo y fácil de manejar pero cuando a la hora de la verdad te piden que tu mismo crees con tus manos uno desde cero, si es una tarea bastante compleja ya que debes de implementar varios conocimiento para realizar de la mejor forma el programa, partiendo desde programación básica hasta interfaces, y se me hizo un gran desafío que me gustó afrontar ya que cada enseñanza nueva es bien recibida y es algo que en un futuro pueda aplicar en algún gran proyecto
